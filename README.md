@@ -1,6 +1,6 @@
-L# CineVerse 
+## Estado del proyecto
 
-CineVerse es una página web creada para mostrar un pequeño catálogo de películas y series.
+Actualmente el proyecto cuenta con la estructura inicial, componentes principales y una página de inicio con un catálogo básico.
 
 ## ¿Qué tiene?
 
