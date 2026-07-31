@@ -33,3 +33,7 @@ Luego abrir el enlace que aparece en la terminal.
 ## Autor
 
 Proyecto realizado como actividad de clase.
+
+## Estado del proyecto
+
+Actualmente el proyecto cuenta con la estructura inicial, componentes principales y una página de inicio con un catálogo básico.
